@@ -1,0 +1,16 @@
+PLACEHOLDER FOR LOGO #1
+
+Please replace this file with your school logo image.
+Supported formats: .png, .jpg, .jpeg, .svg
+
+Recommended size: 200x200px or higher (square logo)
+Minimum size: 100x100px
+
+Once you place your logo image here, rename it to:
+- school-logo-primary.png
+OR
+- school-logo-primary.svg
+OR  
+- school-logo-primary.jpg
+
+Delete this placeholder file after adding your logo.
